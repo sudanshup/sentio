@@ -210,10 +210,7 @@ for details.
 
 ## 📞 Contact
 
-Created by [Your Name] - [@yourtwitter](https://twitter.com/yourtwitter)
-
-Project Link:
-[https://github.com/yourusername/sentio](https://github.com/yourusername/sentio)
+Created by Sudanshu - https://www.linkedin.com/in/sudanshu-parulekar/
 
 ---
 
